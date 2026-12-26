@@ -1,0 +1,16 @@
+# Changelog
+
+What changed in each version of the kit, and what an agent made from an earlier version does when it takes the update. The newest version comes first. `VERSION` holds the current one.
+
+## 0.1.0, 22 December 2026
+
+The first version.
+
+- The Learn connection, required, with Brainio, Slack and GitHub as optional sources of the owner's work. Slack and GitHub are read only.
+- The skill `learn`: prepare tonight by the rules Learn answers, answer from the owner's reading in chat, and returns.
+- Returns go into Brainio by the rules when it is connected, and into the evening message when it is not. Nothing else is written to Brainio.
+- The schedule "Learn: prepare tonight", weekdays, timed in the first session to 2 hours 30 minutes before the reading hour. It is the only schedule: no hourly check.
+- The first session in `ONBOARDING.md`. It asks the owner once to set Learn's Tool access to Allow, because on DAM a new connection only reads until then, and says how to get the evening message in a Slack direct message.
+- `INSTALL.md` for an assistant that exists.
+
+**Update:** nothing to do.

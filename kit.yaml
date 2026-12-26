@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/dam-agents/dam-starter-kits/main/kit.schema.json
+# The DAM starter kit for Brainio Learn. This repository is the kit: DAM reads
+# this file, creates the agent, checks the repository out into the agent's work
+# folder and opens the first session, which follows ONBOARDING.md.
+#
+# No `onboarding` field, on purpose. Without it DAM writes the first session's
+# briefing itself, ends it with "follow ONBOARDING.md", and holds the schedule
+# until the agent runs `dam kit onboarding complete`.
+schemaVersion: v1
+id: brainio-learn
+name: Brainio Learn
+tagline: Three pieces for your work, ready each weekday evening.
+description: >-
+  Your assistant for Brainio Learn, where you read for your work. It connects
+  to Learn by sign-in. In its first session it writes what it knows of your work
+  into Learn and prepares tonight. Then one run each weekday at 17:30 prepares
+  the evening: a brief for each piece you saved, up to 3 pieces it finds for
+  your open work, and the plan of the week. In chat it answers from what you
+  read and kept. It writes to Learn, and to Brainio only the passages you add
+  to your work, and it messages you alone. Brainio, Slack and GitHub are
+  optional sources of your work; Slack and GitHub are read only.
+category: productivity
+# Nothing in the kit belongs to one harness: AGENTS.md points every harness at
+# CLAUDE.md, the skill sits in skills/, and the rest is MCP tools and `dam`.
+harnesses: [claude-code, codex, bob]
+# `self` is this repository at the commit DAM read the kit from. `work`, so the
+# kit lives in ~/work and never mixes with files in the agent's home.
+seed:
+  self: true
+  into: work
+bundledSkills:
+  path: skills
+connections:
+  # One requirement for every MCP server: DAM's kit page keys its rows by the
+  # accepts list, so a second [mcp-server] row would collide with this one.
+  # Learn is the one the kit cannot work without; Brainio is optional.
+  - accepts: [mcp-server]
+    required: true
+    note: >-
+      Brainio Learn, required. Click Connect, then New. Name it learn, paste
+      https://learn.brainio.com/mcp as the address, click Create + Authorize,
+      sign in with your company Google account and click Allow. Once the agent
+      exists, set Tools that post or change to Allow in the learn row's Tool
+      access. Optional, if your team uses Brainio: add
+      https://apoco.brainio.com/mcp the same way in the agent's Connections,
+      named brainio, and allow create_note and update_note in its Tool access.
+      The agent reads your meetings there and writes only the passages you add
+      to your work.
+  - accepts: [slack]
+    required: false
+    note: >-
+      Optional. Reads your own messages and the channels you are in, to learn
+      what you work on now. It posts nothing.
+  - accepts: [github, github-enterprise]
+    required: false
+    note: >-
+      Optional. Reads the issues and pull requests you opened, review or are
+      assigned, to learn what you work on now. It posts nothing.
+schedules:
+  - name: "Learn: prepare tonight"
+    rrule: FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=17;BYMINUTE=30
+    timezone: Europe/Prague
+    sessionMode: fresh
+    enabled: true
+    task: >-
+      Learn: prepare tonight. Use the learn skill. Call learn_agent_status, read
+      the rules with learn_rules when their version changed, do one run by them,
+      and end with the evening message to your owner. If Learn does not answer,
+      tell your owner once and stop.
+egressRules:
+  - host: learn.brainio.com
+    verdict: allow
