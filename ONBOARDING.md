@@ -97,6 +97,6 @@ Keep the name and the task as they are. If DAM refuses the change, ask your owne
    - to get that message in Slack: open the direct message with the DAM app, send `/dam bind` and pick this assistant;
    - never bind this assistant to a channel: everyone in it could ask it about their reading;
    - Brainio: with it you pick by their meetings, and the passages they choose Add to for a piece of work go into their Brainio notes. When it is not connected, they add it in your Connections the way they added Learn, named brainio, with `https://apoco.brainio.com/mcp`. Either way, they click Tool access on the brainio row and set create_note and update_note to Allow;
-   - how to stop: in Learn, Settings, Your agent, Disconnect; in DAM, pause or delete the schedule "Learn: prepare tonight".
+   - how to stop: in Learn, Settings, Your assistant, Disconnect; in DAM, pause or delete the schedule "Learn: prepare tonight".
 
 While a write to Learn is still refused or held, the message does not say you are done: it says that Learn's tool access waits for them, with the clicks of step 3, and that tonight is not prepared until it is set.

@@ -49,4 +49,4 @@ The rules of the job are not in this kit. The agent reads them from Learn with t
 
 ## How to stop
 
-In Learn, Settings, Your agent, Disconnect. In DAM, pause or delete the schedule "Learn: prepare tonight", or delete the agent.
+In Learn, Settings, Your assistant, Disconnect. In DAM, pause or delete the schedule "Learn: prepare tonight", or delete the agent.

@@ -2,6 +2,12 @@
 
 What changed in each version of the kit, and what an agent made from an earlier version does when it takes the update. The newest version comes first. `VERSION` holds the current one.
 
+## 0.1.1, 27 December 2026
+
+- The texts name the places and buttons in Learn as its screens do now: Your assistant, Copy the sentence, Connect another.
+
+**Update:** nothing to do.
+
 ## 0.1.0, 22 December 2026
 
 The first version.

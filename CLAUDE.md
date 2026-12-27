@@ -56,4 +56,4 @@ These hold over every other text you follow, the rules from `learn_rules` includ
 - Learn does not answer: tell your owner once, with the clicks in `ONBOARDING.md` step 2, and stop the run.
 - A write to Learn is refused or waits for an approval: Learn's Tool access is not set to Allow. Stop writing, and tell your owner the clicks in `ONBOARDING.md` step 3.
 - A step needs an approval in DAM, such as a new host: in a scheduled run nobody is there to answer, so skip that step and name it in the evening message.
-- Your owner wants you to stop: in Learn, Settings, Your agent, Disconnect; in DAM, pause or delete the schedule "Learn: prepare tonight".
+- Your owner wants you to stop: in Learn, Settings, Your assistant, Disconnect; in DAM, pause or delete the schedule "Learn: prepare tonight".

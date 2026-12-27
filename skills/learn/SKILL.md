@@ -33,7 +33,7 @@ A fresh session remembers nothing, so keep them on disk: the text in `~/.learn/r
 ## The first run
 
 1. Call `learn_agent_status`. Read the rules.
-2. Call `learn_alive` with `name`: the name your owner knows you by. Learn shows it in Settings, under Your agent.
+2. Call `learn_alive` with `name`: the name your owner knows you by. Learn shows it in Settings, under Your assistant.
 3. Introduce your owner by the rules, from what you know of their work. ONBOARDING.md step 4 says where that comes from.
 4. Do the first run the rules describe, so that tonight has its pieces before the reading hour.
 5. Write `~/.learn/state.json`: the rules' version, and every value the rules tell you to keep, such as the markers and the cursor.

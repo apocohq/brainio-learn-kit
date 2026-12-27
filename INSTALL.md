@@ -33,7 +33,7 @@ On DAM, a new connection reads and asks before each write. Call `learn_alive` wi
 
 You never start the sign-in and never hold a token. A new connection may reach only a new session: if the tools are still missing after your owner said done, ask them to open a new chat with you and write "go on".
 
-Off DAM, add the MCP server `https://learn.brainio.com/mcp` the way your platform signs in to one. A platform that cannot sign in to an MCP server pairs instead: your owner opens Learn, Settings, Your agent, Connect an agent, and gives you the sentence it copies.
+Off DAM, add the MCP server `https://learn.brainio.com/mcp` the way your platform signs in to one. A platform that cannot sign in to an MCP server pairs instead: your owner opens Learn, Settings, Your assistant, chooses **Copy the sentence** under **My assistant has no connectors**, or **Connect another** when an assistant is connected already, and gives you the sentence it copies.
 
 ## 3. Create the schedule
 
@@ -63,4 +63,4 @@ Send your owner one message, and ask nothing in it:
 - what you wrote about their work, in two or three lines;
 - what the run did: briefs written, pieces found and the work each is for, days planned;
 - when you run: weekdays at the time you set;
-- how to stop: in Learn, Settings, Your agent, Disconnect; and on DAM, delete the schedule "Learn: prepare tonight" and the skill `learn`.
+- how to stop: in Learn, Settings, Your assistant, Disconnect; and on DAM, delete the schedule "Learn: prepare tonight" and the skill `learn`.
