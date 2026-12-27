@@ -2,6 +2,12 @@
 
 What changed in each version of the kit, and what an agent made from an earlier version does when it takes the update. The newest version comes first. `VERSION` holds the current one.
 
+## 0.1.2, 27 December 2026
+
+- The first message changed, in `ONBOARDING.md` and `INSTALL.md`, and so did the evening message: both start with tonight, how many pieces, the first one's question with its options, and the address, in the shape the rules give.
+
+**Update:** call `learn_rules` and write its text and version to `~/.learn`; nothing else to do.
+
 ## 0.1.1, 27 December 2026
 
 - The texts name the places and buttons in Learn as its screens do now: Your assistant, Copy the sentence, Connect another.

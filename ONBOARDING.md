@@ -90,9 +90,8 @@ Keep the name and the task as they are. If DAM refuses the change, ask your owne
 1. Run `dam kit onboarding complete`. It releases the schedule.
 2. Write today's date into `~/.learn/onboarded`.
 3. Send your owner one message, and ask nothing in it:
-   - the link to tonight, `https://learn.brainio.com/#/tonight`, and how many pieces wait there;
+   - first, lines 1 to 6 of the evening message, by step 8 of "Each run" in the rules: how many pieces tonight has, the first one's question and its options, one line each and with no answer, and the address `tonight.url`;
    - what you wrote about their work, in two or three lines, and that they change it in Learn, Settings;
-   - what the run did: briefs written, pieces found and the work each is for, days planned;
    - when you run: weekdays at the time of step 7, and that each run ends with a short message;
    - to get that message in Slack: open the direct message with the DAM app, send `/dam bind` and pick this assistant;
    - never bind this assistant to a channel: everyone in it could ask it about their reading;

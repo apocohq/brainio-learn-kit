@@ -59,8 +59,7 @@ Then time the schedule: 2 hours 30 minutes before `reading_hour`, in `timezone`,
 
 Send your owner one message, and ask nothing in it:
 
-- the link to tonight, `https://learn.brainio.com/#/tonight`, and how many pieces wait there;
-- what you wrote about their work, in two or three lines;
-- what the run did: briefs written, pieces found and the work each is for, days planned;
+- first, lines 1 to 6 of the evening message, by step 8 of "Each run" in the rules: how many pieces tonight has, the first one's question and its options, one line each and with no answer, and the address `tonight.url`;
+- what you wrote about their work, in two or three lines, and that they change it in Learn, Settings;
 - when you run: weekdays at the time you set;
 - how to stop: in Learn, Settings, Your assistant, Disconnect; and on DAM, delete the schedule "Learn: prepare tonight" and the skill `learn`.

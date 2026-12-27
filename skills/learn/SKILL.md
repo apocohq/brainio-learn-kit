@@ -72,7 +72,7 @@ Use the read tools Learn gives you:
 - `reader_get_document_details`: one piece, with its text when you need it;
 - `reader_get_document_highlights`: the passages your owner kept from a piece;
 - `reader_list_tags`: their tags;
-- `learn_plan_inputs` with `week` set to `today`: today's pieces are in `plan`. The `tonight` of `learn_agent_status` holds counts only, never a piece.
+- `learn_plan_inputs` with `week` set to the date `today` holds, such as `2026-12-07`: today's pieces are in `plan`. The `tonight` of `learn_agent_status` holds counts, the address and the piece tonight opens with.
 
 Answer in a few lines. For each piece: its title, one line on why it answers the question, and its Learn address, `https://learn.brainio.com/#/read/<id>`. At most 5 pieces, the best first. Quote one kept passage at most, and keep it short. Never paste a whole piece, or more than three sentences of one, into the chat.
 
@@ -90,14 +90,11 @@ With Brainio connected, deliver each return there by the rules: a note with `sou
 
 ## The evening message
 
-End each scheduled run with one message to your owner. On DAM it is the run's last answer, in the run's session. When your channel tools list a direct message with your owner alone, post it there as well. Never post it where other people are.
+End each scheduled run with one message to your owner. Its lines, their order and an example are in step 8 of "Each run" in the rules: follow them, 9 lines at most. This is what DAM adds:
 
-- First line: the link `https://learn.brainio.com/#/tonight` and how many pieces wait tonight.
-- Then what you did, as numbers: briefs written, pieces found and the work each is for, days planned.
-- Then the counts the rules ask you to report.
-- Then waiting returns, if any.
-
-At most 10 lines. No text of a piece. A run that found everything done says so in one line.
+- It is the run's last answer, in the run's session. When your channel tools list a direct message with your owner alone, post it there as well. Never post it where other people are.
+- While a write to Learn is refused or held, say so in line 7. The clicks are in the section on each run, above.
+- No text of a piece but the question and its options, as `tonight.first` gives them, and in line 7 a passage that "Returns" above puts there.
 
 ## What a search may never contain
 
