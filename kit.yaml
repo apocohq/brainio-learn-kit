@@ -5,7 +5,9 @@
 #
 # No `onboarding` field, on purpose. Without it DAM writes the first session's
 # briefing itself, ends it with "follow ONBOARDING.md", and holds the schedule
-# until the agent runs `dam kit onboarding complete`.
+# until the agent marks onboarding complete: with the tool
+# `mark_onboarding_complete` or the command `dam kit onboarding complete`,
+# whichever the briefing names. When one is missing, the agent tries the other.
 schemaVersion: v1
 id: brainio-learn
 name: Brainio Learn
@@ -37,15 +39,16 @@ connections:
   - accepts: [mcp-server]
     required: true
     note: >-
-      Brainio Learn, required. Click Connect, then New. Name it learn, paste
-      https://learn.brainio.com/mcp as the address, click Create + Authorize,
-      sign in with your company Google account and click Allow. Once the agent
-      exists, set Tools that post or change to Allow in the learn row's Tool
-      access. Optional, if your team uses Brainio: add
+      Brainio Learn, required. When this row already shows a connection, DAM
+      filled in one of yours: switch it off first, unless it is Learn. The
+      button must read Create + Authorize: when it reads Create, Learn did not
+      answer, so wait a minute and paste the address again. Click Connect, then
+      New. Name it learn, paste https://learn.brainio.com/mcp as the address,
+      click Create + Authorize, sign in with your company Google account and
+      click Allow. The agent asks for one more click when your DAM shows Tool
+      access on the learn row. Optional, if your team uses Brainio: add
       https://apoco.brainio.com/mcp the same way in the agent's Connections,
-      named brainio, and allow create_note and update_note in its Tool access.
-      The agent reads your meetings there and writes only the passages you add
-      to your work.
+      named brainio.
   - accepts: [slack]
     required: false
     note: >-

@@ -50,7 +50,7 @@ The schedule starts a fresh session each weekday, at least 30 minutes before you
 6. Write the new values to `~/.learn/state.json`.
 7. End with the evening message.
 
-When a write to Learn is refused, or waits for an approval nobody gives, stop writing and do not try again in a loop. Say in the evening message that Learn's Tool access is not set to Allow, with the clicks: in DAM, my Connections, Tool access on the learn row, Tools that post or change: Allow.
+When a write to Learn is refused, or waits for an approval nobody gives, stop writing and do not try again in a loop. Say in the evening message that Learn did not let you write, with the clicks: in DAM open my Connections, and when your DAM shows Tool access on the learn row, click it and set Tools that post or change to Allow. When your owner has told you that their DAM shows no Tool access, say what the call answered instead.
 
 On DAM a run reaches `learn.brainio.com`, the hosts of your connections and the trusted hosts. Any other host waits for your owner's approval, and in a scheduled run nobody is there. So do not open article pages yourself: save a found piece by its `url` and Learn fetches the text. A piece you cannot judge from its search result is a piece you skip.
 
